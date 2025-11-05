@@ -1,0 +1,690 @@
+@font-face {
+  font-family: raju;
+  src: url(./KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3yUBA.woff2);
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+}
+
+html {
+  font-size: clamp(14px, 1vw, 18px);
+  font-family: raju;
+}
+
+.main {
+  height: 100%;
+  width: 100%;
+}
+
+.main {
+  max-width: 2000px;
+}
+
+.main {
+  width: 100%;
+}
+.main .title {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem 2rem;
+}
+.main .title .icon {
+  padding-top: 0.5rem;
+}
+.main .title .icon i {
+  font-size: 1.5rem;
+  color: #616161;
+  cursor: pointer;
+}
+.main .ecosystem {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  align-items: center;
+  margin-bottom: 7rem;
+  background: linear-gradient(#F3FCFF, #FBE1EB);
+}
+.main .ecosystem .upper {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.main .ecosystem .upper .top {
+  width: 100%;
+}
+.main .ecosystem .upper .top img {
+  -o-object-fit: cover;
+     object-fit: cover;
+  width: 100%;
+}
+.main .ecosystem .upper .bottom {
+  width: 100%;
+  padding: 0rem 2rem;
+}
+.main .ecosystem .upper .bottom h1 {
+  font-size: 5.2rem;
+  text-align: center;
+  font-weight: 700;
+}
+.main .ecosystem .texts {
+  width: 100%;
+  margin-top: 7rem;
+  padding-bottom: 10rem;
+}
+.main .ecosystem .texts p {
+  font-size: 3.2rem;
+  text-align: center;
+}
+.main .content1 {
+  display: flex;
+  flex-direction: column;
+  gap: 5rem;
+  width: 100%;
+  padding-bottom: 5rem;
+}
+.main .content1 .community {
+  padding: 0rem 1.5rem;
+}
+.main .content1 .community h1 {
+  padding-top: 2rem;
+  font-size: 2rem;
+  text-transform: capitalize;
+  text-align: left;
+}
+.main .content1 .community p {
+  padding-top: 2rem;
+  font-size: 1.5rem;
+  text-align: left;
+  font-weight: 300;
+}
+.main .content1 .community img {
+  margin-top: 4rem;
+  width: 100%;
+}
+.main .content1 .events {
+  width: 100%;
+  padding: 0rem 1.5rem;
+}
+.main .content1 .events h1 {
+  padding-top: 2rem;
+  font-size: 2rem;
+  text-transform: capitalize;
+  text-align: left;
+}
+.main .content1 .events p {
+  padding-top: 2rem;
+  font-size: 1.5rem;
+  text-align: left;
+  font-weight: 300;
+}
+.main .content1 .events img {
+  margin-top: 4rem;
+  width: 100%;
+}
+.main .content1 .packages {
+  width: 100%;
+  padding: 0rem 1.5rem;
+}
+.main .content1 .packages h1 {
+  padding-top: 2rem;
+  font-size: 2rem;
+  text-transform: capitalize;
+  text-align: left;
+}
+.main .content1 .packages p {
+  padding-top: 2rem;
+  font-size: 1.5rem;
+  text-align: left;
+  font-weight: 300;
+}
+.main .content1 .packages img {
+  margin-top: 4rem;
+  width: 100%;
+}
+.main .involve {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0rem;
+  margin-bottom: 6rem;
+}
+.main .involve .top img {
+  width: 100%;
+}
+.main .involve .bottom {
+  width: 100%;
+}
+.main .involve .bottom #com {
+  font-weight: 900;
+  color: rgb(47, 46, 46);
+  font-size: 1.5rem;
+  margin: 1.5rem 2rem;
+}
+.main .involve .bottom h1 {
+  font-size: 4rem;
+  margin: 1.5rem 2rem;
+}
+.main .involve .bottom p {
+  font-size: 1.5rem;
+  margin: 1.5rem 2rem;
+}
+.main .involve .bottom .buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1rem 2rem;
+}
+.main .involve .bottom .buttons #but1 {
+  width: 60%;
+  padding: 1rem;
+  background-color: transparent;
+  border: 1px solid royalblue;
+  color: royalblue;
+  border-radius: 50px;
+  font-size: 1.2rem;
+}
+.main .involve .bottom .buttons #but1:hover {
+  background-color: royalblue;
+  color: white;
+  cursor: pointer;
+}
+.main .involve .bottom .buttons #but2 {
+  margin-left: 2rem;
+  width: 70%;
+  padding: 1rem 0rem;
+  border: none;
+  outline: none;
+  background-color: transparent;
+  color: black;
+  font-size: 1rem;
+  font-weight: 600;
+  transition: all ease 2s;
+  display: flex;
+}
+.main .involve .bottom .buttons #but2 #icon {
+  font-size: 1.2rem;
+}
+.main .involve .bottom .buttons #but2:hover i {
+  transform: translateX(8px);
+}
+.main .involve .bottom .buttons #but2:hover {
+  cursor: pointer;
+}
+.main .consultant {
+  background: linear-gradient(#F6FBFB, #FCFCE2);
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.main .consultant .top {
+  width: 100%;
+  padding-top: 2rem;
+  margin-bottom: 3rem;
+}
+.main .consultant .top img {
+  width: 100%;
+}
+.main .consultant .bottom {
+  width: 100%;
+  padding-bottom: 3rem;
+  padding-left: 2rem;
+}
+.main .consultant .bottom h2 {
+  color: rgb(49, 48, 48);
+  font-weight: 600;
+  font-size: 2rem;
+  margin-bottom: 2rem;
+}
+.main .consultant .bottom h1 {
+  font-weight: 900;
+  font-size: 4rem;
+  margin-bottom: 3rem;
+}
+.main .consultant .bottom p {
+  font-size: 1.5rem;
+  padding-bottom: 1rem;
+  margin-bottom: 2rem;
+}
+.main .consultant .bottom button {
+  background-color: royalblue;
+  color: white;
+  border-radius: 50px;
+  font-size: 1.2rem;
+  padding: 1rem 4rem;
+  border: none;
+  outline: none;
+}
+.main .consultant .bottom button:hover {
+  cursor: pointer;
+}
+.main .invitation {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  padding-bottom: 3rem;
+  padding-left: 2rem;
+}
+.main .invitation .top {
+  width: 100%;
+}
+.main .invitation .top img {
+  width: 100%;
+}
+.main .invitation .bottom {
+  width: 100%;
+}
+.main .invitation .bottom h2 {
+  color: rgb(57, 52, 52);
+  font-size: 2rem;
+  font-weight: 600;
+  margin-bottom: 2rem;
+}
+.main .invitation .bottom h1 {
+  font-weight: 900;
+  font-size: 4rem;
+  margin-bottom: 3rem;
+}
+.main .invitation .bottom p {
+  font-size: 1.5rem;
+  padding-bottom: 1rem;
+  margin-bottom: 2rem;
+}
+.main .invitation .bottom button {
+  background-color: transparent;
+  border: 2px solid royalblue;
+  color: royalblue;
+  padding: 1rem 2rem;
+  border-radius: 50px;
+  font-size: 1.2rem;
+}
+.main .invitation .bottom button:hover {
+  background-color: royalblue;
+  color: white;
+  cursor: pointer;
+}
+.main .package {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  padding-bottom: 3rem;
+  padding-left: 2rem;
+  background: linear-gradient(#F5FBFE, #FCFCE2);
+  margin-bottom: 5rem;
+}
+.main .package .top {
+  width: 100%;
+  padding-top: 2rem;
+}
+.main .package .top img {
+  width: 100%;
+}
+.main .package .bottom {
+  width: 100%;
+}
+.main .package .bottom h2 {
+  color: rgb(57, 52, 52);
+  font-size: 2rem;
+  font-weight: 600;
+  margin-bottom: 2rem;
+}
+.main .package .bottom h1 {
+  font-weight: 900;
+  font-size: 4rem;
+  margin-bottom: 3rem;
+}
+.main .package .bottom p {
+  font-size: 1.5rem;
+  padding-bottom: 1rem;
+  margin-bottom: 2rem;
+}
+.main .package .bottom button {
+  background-color: royalblue;
+  border: none;
+  color: white;
+  outline: none;
+  padding: 1rem 2rem;
+  border-radius: 50px;
+  font-size: 1.2rem;
+}
+.main .package .bottom button:hover {
+  cursor: pointer;
+}
+.main .started {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 4rem;
+}
+.main .started .box {
+  width: 90%;
+  background-color: #042449;
+  border-radius: 50px;
+}
+.main .started .box .inner {
+  width: 100%;
+  background-image: url(./started.png);
+  background-size: cover;
+  transform: rotateX(90 deg);
+  padding: 6rem 3rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  border-radius: 50px;
+}
+.main .started .box .inner h1 {
+  color: white;
+  font-size: 4rem;
+}
+.main .started .box .inner p {
+  color: white;
+  font-size: 1.5rem;
+  font-weight: 400;
+}
+.main .started .box .inner .butt {
+  width: 100%;
+}
+.main .started .box .inner .butt .install {
+  width: 40%;
+  background-color: white;
+  color: royalblue;
+  border-radius: 50px;
+  padding: 1rem 2rem;
+  font-size: 1rem;
+  font-weight: 700;
+  border: none;
+}
+.main .started .box .inner .butt .install:hover {
+  cursor: pointer;
+}
+.main .started .box .inner .butt #but3 {
+  background-color: transparent;
+  border: none;
+  color: white;
+  outline: none;
+  font-size: 1.2rem;
+  margin-top: 1rem;
+  margin-left: 2rem;
+  transition: all ease 2s;
+  display: flex;
+}
+.main .started .box .inner .butt #but3 #icon {
+  font-size: 1.2rem;
+}
+.main .started .box .inner .butt #but3:hover #icon {
+  transform: translateX(10px);
+}
+.main .started .box .inner .butt #but3:hover {
+  cursor: pointer;
+}
+.main .footer {
+  background-color: #F8F9FA;
+  width: 100%;
+}
+.main .footer .top {
+  width: 100%;
+  padding-left: 3rem;
+}
+.main .footer .top .image {
+  padding: 3rem 0rem;
+}
+.main .footer .top .box {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+.main .footer .top .box .section1 h2 {
+  font-size: 1.5rem;
+  font-weight: 800;
+}
+.main .footer .top .box .section1 p {
+  font-size: 1rem;
+  font-weight: 300;
+}
+.main .footer .top .box .section2 h2 {
+  font-size: 1.5rem;
+  font-weight: 800;
+}
+.main .footer .top .box .section2 p {
+  font-size: 1rem;
+  font-weight: 300;
+}
+.main .footer .top .box .section3 h2 {
+  font-size: 1.5rem;
+  font-weight: 800;
+}
+.main .footer .top .box .section3 p {
+  font-size: 1rem;
+  font-weight: 300;
+}
+.main .footer .top .box P:hover {
+  text-decoration: underline;
+  cursor: pointer;
+}
+.main .footer .bottom {
+  width: 100%;
+  padding-bottom: 3rem;
+  display: flex;
+  justify-content: space-evenly;
+}
+.main .footer .bottom i {
+  font-size: 1.5rem;
+  color: black;
+}
+.main .footer .bottom a {
+  text-decoration: none;
+}
+.main .footer .bottom img {
+  height: 1.5rem;
+}
+.main .footer .bottom i:hover {
+  cursor: pointer;
+}
+.main .footer .bottom img:hover {
+  cursor: pointer;
+}
+.main hr {
+  margin-left: 1rem;
+  margin-right: 1rem;
+  width: 90%;
+  color: rgb(110, 109, 109);
+}
+.main .footer1 {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0rem;
+}
+.main .footer1 p {
+  text-align: center;
+  font-size: 1.2rem;
+  padding: 1rem 2rem;
+}
+.main .footer1 .end {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  flex-direction: row;
+  padding: 0rem 2rem;
+  padding-bottom: 5rem;
+}
+.main .footer1 .end p {
+  font-size: 1rem;
+}
+.main .footer1 .end p:hover {
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+@media (min-width: 900px) {
+  .main .ecosystem .upper {
+    flex-direction: row-reverse;
+    justify-content: space-between;
+  }
+  .main .ecosystem .upper .top {
+    padding-top: 5rem;
+    padding-right: 3rem;
+    width: 50%;
+  }
+  .main .ecosystem .upper .top img {
+    -o-object-fit: cover;
+       object-fit: cover;
+    width: 100%;
+  }
+  .main .ecosystem .upper .bottom {
+    padding-top: 10rem;
+    padding-left: 3rem;
+    width: 50%;
+  }
+  .main .content1 {
+    flex-direction: row;
+    justify-content: space-evenly;
+  }
+  .main .content1 .community {
+    width: 33%;
+  }
+  .main .content1 .community hr {
+    width: 60%;
+  }
+  .main .content1 .events {
+    width: 33%;
+  }
+  .main .content1 .events hr {
+    width: 60%;
+  }
+  .main .content1 .packages {
+    width: 33%;
+  }
+  .main .content1 .packages hr {
+    width: 60%;
+  }
+  .main .involve {
+    flex-direction: row-reverse;
+    justify-content: space-evenly;
+  }
+  .main .involve .top {
+    width: 40%;
+  }
+  .main .involve .bottom {
+    padding-top: 8rem;
+    width: 40%;
+  }
+  .main .involve .bottom .buttons {
+    flex-direction: row;
+  }
+  .main .consultant {
+    flex-direction: row;
+    justify-content: space-evenly;
+  }
+  .main .consultant .top {
+    width: 50%;
+  }
+  .main .consultant .bottom {
+    padding-top: 4rem;
+    width: 50%;
+    padding-right: 13rem;
+  }
+  .main .invitation {
+    flex-direction: row-reverse;
+    justify-content: space-evenly;
+    padding-left: 6rem;
+    padding-right: 3rem;
+  }
+  .main .invitation .top {
+    width: 50%;
+  }
+  .main .invitation .bottom {
+    padding-top: 11rem;
+    width: 50%;
+    padding-right: 13rem;
+  }
+  .main .package {
+    flex-direction: row;
+    justify-content: space-evenly;
+    padding-left: 6rem;
+    padding-right: 3rem;
+  }
+  .main .package .top {
+    width: 50%;
+    padding-top: 6rem;
+  }
+  .main .package .bottom {
+    padding-top: 6rem;
+    width: 50%;
+    padding-right: 13rem;
+  }
+  .main .started .box .inner {
+    padding-left: 6rem;
+  }
+  .main .started .box .inner .butt {
+    display: flex;
+  }
+  .main .started .box .inner .butt .install {
+    width: 10%;
+  }
+  .main .footer .top {
+    display: flex;
+    justify-content: space-between;
+  }
+  .main .footer .top .box {
+    flex-direction: row;
+    margin-right: 6rem;
+    justify-content: space-evenly;
+  }
+  .main .footer .top .box .section1 {
+    padding-top: 4rem;
+  }
+  .main .footer .top .box .section1 h2 {
+    padding-bottom: 1rem;
+  }
+  .main .footer .top .box .section1 p {
+    padding-bottom: 1rem;
+  }
+  .main .footer .top .box .section2 {
+    padding-top: 4rem;
+  }
+  .main .footer .top .box .section2 h2 {
+    padding-bottom: 1rem;
+  }
+  .main .footer .top .box .section2 p {
+    padding-bottom: 1rem;
+  }
+  .main .footer .top .box .section3 {
+    padding-top: 4rem;
+  }
+  .main .footer .top .box .section3 h2 {
+    padding-bottom: 1rem;
+  }
+  .main .footer .top .box .section3 p {
+    padding-bottom: 1rem;
+  }
+  .main .footer .bottom {
+    justify-content: flex-start;
+    gap: 2rem;
+    padding-left: 3rem;
+  }
+  .main hr {
+    margin-left: 4rem;
+  }
+  .main .footer1 {
+    flex-direction: row;
+  }
+  .main .footer1 p {
+    padding-top: 6rem;
+    padding-bottom: 5rem;
+    text-align: left;
+  }
+}/*# sourceMappingURL=style.css.map */
